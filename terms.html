@@ -7,6 +7,9 @@
   <meta name="description" content="Terms of Use for the Canji browser extension and website." />
   <meta name="theme-color" content="#144534" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&display=swap" />
   <script>if(localStorage.getItem('canji-site-theme')==='dark')document.documentElement.dataset.theme='dark';</script>
   <link rel="stylesheet" href="/assets/styles.css" />
 </head>
@@ -29,25 +32,27 @@
   </header>
 
   <main class="col doc-page">
-    <a class="doc-back" href="/">← Back to Canji</a>
+    <header class="doc-header">
+      <h1 class="doc-title">Terms of Use</h1>
+      <p class="doc-lead">
+        Plain terms for using Canji and this website.
+      </p>
+      <p class="doc-meta">Updated November 7, 2026</p>
+    </header>
 
-    <h1 class="doc-title">Terms of Use</h1>
-    <p class="doc-lead">
-      Simple terms for using Canji and this website.
-    </p>
-    <p class="doc-meta">Last updated November 7, 2026</p>
+    <hr class="doc-divider" />
 
     <section class="doc-section">
-      <h2>1. Using Canji</h2>
+      <h2>Using Canji</h2>
       <p>
         Canji is a free browser extension provided for personal and everyday browsing convenience. By installing or using Canji, you agree to these Terms of Use and our <a href="/privacy">Privacy Policy</a>.
       </p>
     </section>
 
     <section class="doc-section">
-      <h2>2. Exchange Rates Are Informational</h2>
+      <h2>Exchange rates are informational</h2>
       <p>
-        Canji converts displayed prices using daily public reference exchange rates (such as European Central Bank reference rates and open fallback feeds) for quick estimation while browsing.
+        Canji converts displayed prices using daily public reference exchange rates (including European Central Bank reference rates and open fallback feeds) for quick estimation while browsing.
       </p>
       <p>
         Converted amounts are <strong>indicative estimates only</strong> and do not constitute financial, tax, or payment advice. Final billed amounts, taxes, shipping totals, and foreign-transaction fees are always determined by the merchant, payment processor, or your card issuer. Always verify the original price before completing a purchase.
@@ -55,28 +60,28 @@
     </section>
 
     <section class="doc-section">
-      <h2>3. No Warranty</h2>
+      <h2>No warranty</h2>
       <p>
         Canji is provided on an "as is" and "as available" basis without warranties of any kind, whether express or implied, including merchantability, fitness for a particular purpose, or uninterrupted availability of third-party exchange-rate feeds.
       </p>
     </section>
 
     <section class="doc-section">
-      <h2>4. Limitation of Liability</h2>
+      <h2>Limitation of liability</h2>
       <p>
         To the maximum extent permitted by law, the developer of Canji is not liable for any indirect, incidental, or financial loss resulting from reliance on converted prices, temporary rate delays, or third-party website changes.
       </p>
     </section>
 
     <section class="doc-section">
-      <h2>5. Intellectual Property</h2>
+      <h2>Intellectual property</h2>
       <p>
         Canji's source code, name, and visual assets are owned by Richmond Olorunsogo unless otherwise noted in the <a href="https://github.com/richmondsogo/canji/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">repository license</a>.
       </p>
     </section>
 
     <section class="doc-section">
-      <h2>6. Contact</h2>
+      <h2>Contact</h2>
       <p>
         Questions about these terms can be sent to <a href="mailto:richmondsogo@gmail.com">richmondsogo@gmail.com</a> or submitted on <a href="https://github.com/richmondsogo/canji/issues" target="_blank" rel="noopener noreferrer">GitHub</a>.
       </p>
@@ -97,7 +102,7 @@
         <a href="/chrome">Chrome</a>
         <a href="/changelog">Changelog</a>
         <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
+        <a href="/terms" aria-current="page">Terms</a>
         <a href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>

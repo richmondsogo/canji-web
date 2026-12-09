@@ -7,6 +7,9 @@
   <meta name="description" content="Canji Privacy Policy. Local-only price conversion with zero accounts, zero analytics, and zero browsing history collection." />
   <meta name="theme-color" content="#144534" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&display=swap" />
   <script>if(localStorage.getItem('canji-site-theme')==='dark')document.documentElement.dataset.theme='dark';</script>
   <link rel="stylesheet" href="/assets/styles.css" />
 </head>
@@ -29,45 +32,47 @@
   </header>
 
   <main class="col doc-page">
-    <a class="doc-back" href="/">← Back to Canji</a>
+    <header class="doc-header">
+      <h1 class="doc-title">Privacy Policy</h1>
+      <p class="doc-lead">
+        Nothing you browse ever leaves your device.
+      </p>
+      <p class="doc-meta">Effective October 17, 2026 · Updated November 5, 2026</p>
+    </header>
 
-    <h1 class="doc-title">Privacy Policy</h1>
-    <p class="doc-lead">
-      Canji is designed so nothing you browse ever leaves your device.
-    </p>
-    <p class="doc-meta">Effective October 17, 2026 · Last updated November 5, 2026</p>
+    <hr class="doc-divider" />
 
     <section class="doc-section">
-      <h2>1. Zero Data Collection</h2>
+      <h2>Zero data collection</h2>
       <p>
-        This Privacy Policy explains how the Canji browser extension handles information on Mozilla Firefox and Chromium-based browsers (Chrome, Arc, Brave, Edge, Opera, and Vivaldi). We do not collect, store, sell, or transmit personal information, browsing history, or user identities.
+        This policy covers the Canji browser extension on Mozilla Firefox and Chromium-based browsers (Chrome, Arc, Brave, Edge, Opera, and Vivaldi). We do not collect, store, sell, or transmit personal information, browsing history, or user identities.
       </p>
       <ul>
         <li><strong>No accounts or sign-in required.</strong></li>
-        <li><strong>No personal identifiers</strong> (no names, emails, IP logging, or device IDs).</li>
+        <li><strong>No personal identifiers</strong> such as names, email addresses, IP logs, or device IDs.</li>
         <li><strong>No browsing history tracking</strong> or URL collection.</li>
         <li><strong>No keystroke, form, password, or cookie logging.</strong></li>
-        <li><strong>No analytics, tracking beacons, or ad SDKs.</strong></li>
+        <li><strong>No analytics, tracking beacons, or advertising SDKs.</strong></li>
       </ul>
     </section>
 
     <section class="doc-section">
-      <h2>2. Local-Only Page Processing</h2>
+      <h2>Local-only page processing</h2>
       <p>
-        When Canji detects or converts prices on a webpage (through the toolbar popup, right-click menu, on-page prompt, or automatic per-site rules), all scanning and conversion runs locally inside your active browser tab in volatile memory.
+        When Canji detects or converts prices on a webpage (through the toolbar popup, right-click menu, on-page prompt, or automatic per-site rules), all scanning and conversion runs locally inside your active browser tab in memory.
       </p>
       <p>
-        Page text, product descriptions, prices, and website addresses never leave your device. Clicking <strong>Show original</strong> restores the original page text directly from local tab memory without contacting any remote server.
+        Page text, product descriptions, prices, and website addresses never leave your device. Clicking <strong>Show original</strong> restores the original page text directly from tab memory without contacting any server.
       </p>
     </section>
 
     <section class="doc-section">
-      <h2>3. Local Preferences Storage</h2>
+      <h2>Local preferences storage</h2>
       <p>
-        Canji stores your settings strictly in your local browser profile (<code>storage.local</code> and <code>storage.session</code>):
+        Canji stores your settings inside your local browser profile (<code>storage.local</code> and <code>storage.session</code>):
       </p>
       <ul>
-        <li>Your default target currency, bare "$" preference, theme, and display mode.</li>
+        <li>Your default target currency, bare "$" preference, theme, and display style.</li>
         <li>Up to 8 pinned currencies for quick conversion in the popup and right-click menu.</li>
         <li>Per-site rules you configure (Ask, Always, or Never, plus optional site currency pairs).</li>
         <li>Temporary session dismissals cleared automatically when your browser closes.</li>
@@ -76,7 +81,7 @@
     </section>
 
     <section class="doc-section">
-      <h2>4. Public Exchange-Rate Feeds</h2>
+      <h2>Public exchange-rate feeds</h2>
       <p>
         To keep conversion rates current, Canji makes anonymous HTTP <code>GET</code> requests for public base-EUR rate tables with no user identifiers, cookies, or page URLs attached:
       </p>
@@ -88,15 +93,15 @@
     </section>
 
     <section class="doc-section">
-      <h2>5. Browser Permissions</h2>
+      <h2>Browser permissions</h2>
       <p>
-        Canji requests only the permissions needed to detect and convert prices locally, and never requests <code>cookies</code>, <code>history</code>, or <code>webRequest</code>.
+        Canji requests only the permissions required to detect and convert prices locally, and never requests <code>cookies</code>, <code>history</code>, or <code>webRequest</code>.
       </p>
       <table class="perm-table">
         <thead>
           <tr>
             <th>Permission</th>
-            <th>Why Canji needs it</th>
+            <th>Purpose</th>
           </tr>
         </thead>
         <tbody>
@@ -110,7 +115,7 @@
           </tr>
           <tr>
             <td>scripting</td>
-            <td>Runs the local conversion script on already-open tabs when you convert prices or enable Always for a site.</td>
+            <td>Runs the local conversion script on already-open tabs when you convert prices or set a site to Always.</td>
           </tr>
           <tr>
             <td>tabs</td>
@@ -122,7 +127,7 @@
           </tr>
           <tr>
             <td>notifications</td>
-            <td>Displays the converted result when converting highlighted text from the right-click menu.</td>
+            <td>Shows the converted result when converting highlighted text from the right-click menu.</td>
           </tr>
           <tr>
             <td>&lt;all_urls&gt;</td>
@@ -133,14 +138,14 @@
     </section>
 
     <section class="doc-section">
-      <h2>6. Children's Privacy</h2>
+      <h2>Children's privacy</h2>
       <p>
         Canji does not collect, maintain, or solicit personal information from anyone, including children under 13.
       </p>
     </section>
 
     <section class="doc-section">
-      <h2>7. Policy Updates &amp; Contact</h2>
+      <h2>Updates and contact</h2>
       <p>
         If this policy changes, updates will be published here and in the Canji repository with a revised date. For privacy or security questions, contact Richmond Sogo at <a href="mailto:richmondsogo@gmail.com">richmondsogo@gmail.com</a> or open an issue on <a href="https://github.com/richmondsogo/canji/issues" target="_blank" rel="noopener noreferrer">GitHub</a>.
       </p>
@@ -160,7 +165,7 @@
         <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Firefox</a>
         <a href="/chrome">Chrome</a>
         <a href="/changelog">Changelog</a>
-        <a href="/privacy">Privacy</a>
+        <a href="/privacy" aria-current="page">Privacy</a>
         <a href="/terms">Terms</a>
         <a href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>

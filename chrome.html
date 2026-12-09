@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Chrome &amp; Chromium Coming Soon. Canji</title>
-  <meta name="description" content="Canji for Chrome, Arc, Brave, and Edge is coming soon to the Chrome Web Store. Available now on Firefox Add-ons or install locally from GitHub." />
+  <title>Chrome &amp; Chromium. Canji</title>
+  <meta name="description" content="Canji for Chrome, Arc, Brave, and Edge is coming soon to the Chrome Web Store. Live today on Firefox Add-ons or load locally from GitHub." />
   <meta name="theme-color" content="#144534" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&display=swap" />
   <script>if(localStorage.getItem('canji-site-theme')==='dark')document.documentElement.dataset.theme='dark';</script>
   <link rel="stylesheet" href="/assets/styles.css" />
 </head>
@@ -29,36 +32,49 @@
   </header>
 
   <main class="col doc-page">
-    <a class="doc-back" href="/">← Back to Canji</a>
+    <header class="doc-header">
+      <h1 class="doc-title">Chrome, Arc, Brave, and Edge support is coming soon.</h1>
+      <p class="doc-lead">
+        Canji is not on the Chrome Web Store yet. It is live today on Firefox Add-ons, and the Chromium build is already open on GitHub if you want to run it now.
+      </p>
+      <div class="doc-actions">
+        <a class="btn btn-primary" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Install on Firefox</a>
+        <a class="btn btn-secondary" href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+      </div>
+    </header>
 
-    <div class="doc-badge">Coming soon to the Chrome Web Store</div>
-    <h1 class="doc-title">Chrome, Arc, Brave, and Edge support is on the way.</h1>
-    <p class="doc-lead">
-      Canji is not on the Chrome Web Store just yet. The extension is live right now on Firefox Add-ons, and the Chromium build is already open on GitHub if you want to load it today.
-    </p>
-
-    <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;">
-      <a class="btn btn-primary" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Install on Firefox now</a>
-      <a class="btn btn-secondary" href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-    </div>
+    <hr class="doc-divider" />
 
     <section class="doc-section">
-      <h2>Want to run Canji on Chrome, Arc, Brave, or Edge today?</h2>
+      <h2>Run the Chromium build today</h2>
       <p>
-        The Chromium bundle builds cleanly from the open repository and takes less than a minute to load unpacked.
+        The Chromium extension builds cleanly from the repository and takes under a minute to load unpacked.
       </p>
 
       <div class="doc-card">
-        <ol>
-          <li>Clone the repository and build the extension locally:</li>
-        </ol>
-        <pre class="code-block">git clone https://github.com/richmondsogo/canji.git
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-num" aria-hidden="true">1</span>
+            <div class="step-body">
+              <p>Clone the repository and build the local bundle:</p>
+              <pre class="code-block">git clone https://github.com/richmondsogo/canji.git
 cd canji
 npm install
 npm run build</pre>
-        <ol start="2" style="margin-top:16px;margin-bottom:0;">
-          <li>Open <code>chrome://extensions/</code> (or your Chromium browser's Extensions page) and enable <strong>Developer mode</strong>.</li>
-          <li>Click <strong>Load unpacked</strong> and select the generated <code>dist/chrome</code> folder.</li>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num" aria-hidden="true">2</span>
+            <div class="step-body">
+              <p>Open <code>chrome://extensions/</code> (or your browser's Extensions page) and turn on <strong>Developer mode</strong>.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num" aria-hidden="true">3</span>
+            <div class="step-body">
+              <p>Click <strong>Load unpacked</strong> and choose the generated <code>dist/chrome</code> folder.</p>
+            </div>
+          </li>
         </ol>
       </div>
     </section>
@@ -66,7 +82,7 @@ npm run build</pre>
     <section class="doc-section">
       <h2>Store release updates</h2>
       <p>
-        Follow release milestones on the <a href="/changelog">Changelog</a> or watch the <a href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">GitHub repository</a> to see as soon as the Chrome Web Store listing goes live.
+        Check the <a href="/changelog">Changelog</a> or watch the <a href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">GitHub repository</a> to see as soon as the Chrome Web Store listing goes live.
       </p>
     </section>
   </main>
@@ -82,7 +98,7 @@ npm run build</pre>
       </a>
       <div class="pf-links">
         <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Firefox</a>
-        <a href="/chrome">Chrome</a>
+        <a href="/chrome" aria-current="page">Chrome</a>
         <a href="/changelog">Changelog</a>
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>

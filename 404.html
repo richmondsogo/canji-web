@@ -6,6 +6,9 @@
   <title>Page not found. Canji</title>
   <meta name="theme-color" content="#144534" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&display=swap" />
   <script>if(localStorage.getItem('canji-site-theme')==='dark')document.documentElement.dataset.theme='dark';</script>
   <link rel="stylesheet" href="/assets/styles.css" />
 </head>
@@ -27,13 +30,14 @@
   </header>
 
   <main class="col doc-page">
-    <div class="doc-badge">404</div>
-    <h1 class="doc-title">Page not found.</h1>
-    <p class="doc-lead">The page you are looking for does not exist or may have moved.</p>
-    <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap;">
-      <a class="btn btn-primary" href="/">Go home</a>
-      <a class="btn btn-secondary" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Add to Firefox</a>
-    </div>
+    <header class="doc-header">
+      <h1 class="doc-title">Page not found.</h1>
+      <p class="doc-lead">The page you are looking for does not exist or may have moved.</p>
+      <div class="doc-actions">
+        <a class="btn btn-primary" href="/">Return to Canji</a>
+        <a class="btn btn-secondary" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Add to Firefox</a>
+      </div>
+    </header>
   </main>
 
   <footer class="pine-footer compact">

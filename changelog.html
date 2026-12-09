@@ -7,6 +7,9 @@
   <meta name="description" content="Release history and updates for the Canji browser extension." />
   <meta name="theme-color" content="#144534" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&display=swap" />
   <script>if(localStorage.getItem('canji-site-theme')==='dark')document.documentElement.dataset.theme='dark';</script>
   <link rel="stylesheet" href="/assets/styles.css" />
 </head>
@@ -28,43 +31,178 @@
     </div>
   </header>
 
-  <main class="col doc-page">
-    <a class="doc-back" href="/">← Back to Canji</a>
+  <main class="col-wide doc-page">
+    <header class="doc-header">
+      <h1 class="doc-title">Changelog</h1>
+      <p class="doc-lead">Every release and milestone shipped in Canji.</p>
+    </header>
 
-    <h1 class="doc-title">Changelog</h1>
-    <p class="doc-lead">
-      Notable releases and improvements to Canji.
-    </p>
-
-    <article class="release-entry">
-      <div class="release-head">
-        <div class="release-ver">
-          <span class="ver-pill">v2.0.0</span>
-          <h2 style="font-size:19px;font-weight:580;letter-spacing:-0.018em;">Firefox Add-ons launch &amp; full redesign</h2>
+    <div class="changelog-list">
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-11-07">Nov 7, 2026</time>
+          <span class="changelog-version">Version 2.0.0</span>
         </div>
-        <span class="release-date">November 7, 2026</span>
-      </div>
+        <div class="changelog-body">
+          <h2>Firefox Add-ons launch and refined settings</h2>
+          <p class="changelog-summary">
+            Canji is now live on the Firefox Add-ons store, alongside a cleaner settings layout, sharper contrast across light and dark themes, and tighter local security.
+          </p>
+          <ul class="changelog-points">
+            <li>Published the signed release on <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Firefox Add-ons</a>. Chrome, Arc, Brave, and Edge store release is <a href="/chrome">coming soon</a>.</li>
+            <li>Rebuilt the Currencies and Sites settings panels with structured currency rows and a simpler theme switcher.</li>
+            <li>Improved contrast across light and dark modes so converted prices, labels, and borders stay legible on any display.</li>
+            <li>Hardened extension permissions, input validation, and bundle efficiency across Firefox and Chromium builds.</li>
+          </ul>
+        </div>
+      </article>
 
-      <section class="doc-section" style="margin-top:0;">
-        <h3>What's new</h3>
-        <ul>
-          <li><strong>Live on Firefox Add-ons:</strong> Published <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Canji v2.0.0 for Firefox</a> (Chrome Web Store listing coming soon).</li>
-          <li><strong>In-place reversible conversion:</strong> Converts plain prices, price ranges, and split e-commerce spans directly on the page, with one-click restoration back to the exact original price.</li>
-          <li><strong>Three display styles:</strong> Switch between Replace in place, Beside original (<code>€249.00 ($277.14)</code>), and Replace and highlight.</li>
-          <li><strong>Per-site currency rules:</strong> Configure any website to Ask, Always, or Never convert, and lock custom source-to-target currency pairs per site with instant sync across open tabs.</li>
-          <li><strong>Pinned quick-pick currencies:</strong> Pin up to 8 favorite currencies for instant switching inside the toolbar popup and right-click context menu.</li>
-          <li><strong>Theme-aware on-page toolbar:</strong> Follows Light, Dark, and System themes cleanly inside an isolated overlay with hover rate tooltips on every converted price.</li>
-          <li><strong>170+ currencies with daily rates:</strong> Covers 162 fiat currencies and 14 cryptocurrencies using European Central Bank reference rates with automatic fallback mirrors and an offline rate table.</li>
-        </ul>
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-11-06">Nov 6, 2026</time>
+        </div>
+        <div class="changelog-body">
+          <h2>Tactile controls and instant native typography</h2>
+          <p class="changelog-summary">
+            Replaced static controls with spring-driven switches and moved the extension interface to native system fonts for faster startup and a much smaller package.
+          </p>
+          <ul class="changelog-points">
+            <li>Added animated segmented controls and tactile toggles across the toolbar popup and settings pages.</li>
+            <li>Switched extension surfaces to native device typography, cutting bundled font weight and eliminating first-paint flicker.</li>
+            <li>Redesigned the per-site rules list so active domains and conversion modes are easier to scan and edit.</li>
+          </ul>
+        </div>
+      </article>
 
-        <h3>Improvements &amp; fixes</h3>
-        <ul>
-          <li><strong>Instant live tab sync:</strong> Switching a website to Always or Never in Settings now converts or restores already-open tabs immediately.</li>
-          <li><strong>Hardened local security:</strong> Strengthened permission checks, settings validation, and strict content security policy across both Firefox and Chromium bundles.</li>
-          <li><strong>Smaller, faster extension package:</strong> Reduced the packaged extension size by nearly 60% for faster installs and zero external font downloads.</li>
-        </ul>
-      </section>
-    </article>
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-11-05">Nov 5, 2026</time>
+        </div>
+        <div class="changelog-body">
+          <h2>Faster page scanning and live tab sync</h2>
+          <p class="changelog-summary">
+            Removed scanning bottlenecks on heavy product catalogs and made per-site currency rules take effect immediately on tabs you already have open.
+          </p>
+          <ul class="changelog-points">
+            <li>Eliminated redundant scan passes on large storefronts so pages convert smoothly without slowing down scrolling.</li>
+            <li>Added explicit source-to-target currency pairs per website inside Settings.</li>
+            <li>Switching a site to Always or Never now converts or restores already-open tabs immediately without reloading.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-10-30">Oct 30, 2026</time>
+        </div>
+        <div class="changelog-body">
+          <h2>Introducing Canji</h2>
+          <p class="changelog-summary">
+            Completed the rebrand to Canji with the new hexagonal mark, refreshed iconography, and store-ready polish across the extension.
+          </p>
+          <ul class="changelog-points">
+            <li>Unified branding, extension icons, and copy under Canji across the popup, settings, and on-page toolbar.</li>
+            <li>Refined micro-details across focus rings, hover states, and tooltips following a full pre-release audit.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-10-25">Oct 25, 2026</time>
+        </div>
+        <div class="changelog-body">
+          <h2>Cryptocurrency support and storefront verification</h2>
+          <p class="changelog-summary">
+            Expanded the on-page currency switcher to cover major cryptocurrencies and verified conversion behavior against real international e-commerce layouts.
+          </p>
+          <ul class="changelog-points">
+            <li>Added 14 cryptocurrencies to the floating on-page toolbar switcher alongside fiat currencies.</li>
+            <li>Fixed keyboard focus loss while typing inside the currency search picker and tightened popover widths.</li>
+            <li>Softened display font weights and ran end-to-end checks on split prices, price ranges, and checkout totals.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-10-24">Oct 24, 2026</time>
+        </div>
+        <div class="changelog-body">
+          <h2>Theme-aware on-page toolbar</h2>
+          <p class="changelog-summary">
+            Unified Light, Dark, and System theming across the floating on-page capsule and decluttered the browser toolbar popup.
+          </p>
+          <ul class="changelog-points">
+            <li>The floating conversion toolbar now adapts cleanly to your Light, Dark, or System preference without clashing with host websites.</li>
+            <li>Simplified the popup layout so switching currencies, toggling Original vs. Converted, and setting site rules stay one click away.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-10-23">Oct 23, 2026</time>
+        </div>
+        <div class="changelog-body">
+          <h2>Firefox parity and rebuilt settings</h2>
+          <p class="changelog-summary">
+            Brought full feature parity to Firefox and shipped a ground-up rebuild of the extension Settings page.
+          </p>
+          <ul class="changelog-points">
+            <li>Fixed content-script injection paths and background messaging on Firefox for reliable conversion across tabs.</li>
+            <li>Rebuilt Settings with dedicated views for currency defaults, pinned quick-picks, per-site rules, and local settings backup.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-10-21">Oct 21, 2026</time>
+        </div>
+        <div class="changelog-body">
+          <h2>Per-site rules and broader storefront support</h2>
+          <p class="changelog-summary">
+            Introduced Ask, Always, and Never rules for every website and improved currency detection across regional stores.
+          </p>
+          <ul class="changelog-points">
+            <li>Added tri-state per-site rules (Ask, Always, Never) with automatic migration from earlier preference formats.</li>
+            <li>Detected the primary currency on a page automatically so the on-page toolbar shows the active conversion pair.</li>
+            <li>Improved parsing for negative amounts, trailing currency words, and regional storefronts including Jumia Nigeria.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-10-17">Oct 17, 2026</time>
+          <span class="changelog-version">Version 2.0</span>
+        </div>
+        <div class="changelog-body">
+          <h2>In-place conversion engine and 170+ currencies</h2>
+          <p class="changelog-summary">
+            Rewrote the core engine to convert prices directly inside webpages with reversible restoration and resilient daily rates.
+          </p>
+          <ul class="changelog-points">
+            <li>Added in-place conversion for single prices, price ranges, and split e-commerce markup with hover tooltips showing the original figure.</li>
+            <li>Expanded currency coverage to 170+ currencies backed by European Central Bank reference rates, fallback mirrors, and an offline rate table.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="changelog-entry">
+        <div class="changelog-aside">
+          <time class="changelog-date" datetime="2026-10-10">Oct 10, 2026</time>
+          <span class="changelog-version">Version 1.1</span>
+        </div>
+        <div class="changelog-body">
+          <h2>Initial release</h2>
+          <p class="changelog-summary">
+            First production build of the browser extension with dual-API exchange-rate fetching and local-only conversion.
+          </p>
+        </div>
+      </article>
+    </div>
   </main>
 
   <footer class="pine-footer compact">
@@ -79,7 +217,7 @@
       <div class="pf-links">
         <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Firefox</a>
         <a href="/chrome">Chrome</a>
-        <a href="/changelog">Changelog</a>
+        <a href="/changelog" aria-current="page">Changelog</a>
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
         <a href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">GitHub</a>
