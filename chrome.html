@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chrome &amp; Chromium Coming Soon. Canji</title>
+  <meta name="description" content="Canji for Chrome, Arc, Brave, and Edge is coming soon to the Chrome Web Store. Available now on Firefox Add-ons or install locally from GitHub." />
+  <meta name="theme-color" content="#144534" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <script>if(localStorage.getItem('canji-site-theme')==='dark')document.documentElement.dataset.theme='dark';</script>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <header class="topbar always-visible" id="topbar">
+    <a class="topbar-brand" href="/">
+      <svg width="20" height="20" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+        <path d="M33.68 71.09 L33.68 184.91 L132.25 241.81 L222.32 189.81 L222.32 170.19 L132.25 222.19 L50.68 175.09 L50.68 80.91 L132.25 33.81 L222.32 85.81 L222.32 66.19 L132.25 14.19Z" fill="currentColor"/>
+        <path d="M130.96 99.17 L130.96 156.83 L180.89 185.65 L222.32 161.73 L222.32 142.11 L180.89 166.03 L147.96 147.01 L147.96 108.99 L180.89 89.97 L222.32 113.89 L222.32 94.27 L180.89 70.35Z" fill="var(--accent)"/>
+      </svg>
+      <span>canji</span>
+    </a>
+    <div class="topbar-right">
+      <button type="button" class="btn btn-icon theme-btn" id="theme-btn" aria-label="Switch to dark mode" title="Toggle light or dark mode">
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm topbar-cta" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Add to Firefox</a>
+    </div>
+  </header>
+
+  <main class="col doc-page">
+    <a class="doc-back" href="/">← Back to Canji</a>
+
+    <div class="doc-badge">Coming soon to the Chrome Web Store</div>
+    <h1 class="doc-title">Chrome, Arc, Brave, and Edge support is on the way.</h1>
+    <p class="doc-lead">
+      Canji is not on the Chrome Web Store just yet. The extension is live right now on Firefox Add-ons, and the Chromium build is already open on GitHub if you want to load it today.
+    </p>
+
+    <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;">
+      <a class="btn btn-primary" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Install on Firefox now</a>
+      <a class="btn btn-secondary" href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+    </div>
+
+    <section class="doc-section">
+      <h2>Want to run Canji on Chrome, Arc, Brave, or Edge today?</h2>
+      <p>
+        The Chromium bundle builds cleanly from the open repository and takes less than a minute to load unpacked.
+      </p>
+
+      <div class="doc-card">
+        <ol>
+          <li>Clone the repository and build the extension locally:</li>
+        </ol>
+        <pre class="code-block">git clone https://github.com/richmondsogo/canji.git
+cd canji
+npm install
+npm run build</pre>
+        <ol start="2" style="margin-top:16px;margin-bottom:0;">
+          <li>Open <code>chrome://extensions/</code> (or your Chromium browser's Extensions page) and enable <strong>Developer mode</strong>.</li>
+          <li>Click <strong>Load unpacked</strong> and select the generated <code>dist/chrome</code> folder.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2>Store release updates</h2>
+      <p>
+        Follow release milestones on the <a href="/changelog">Changelog</a> or watch the <a href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">GitHub repository</a> to see as soon as the Chrome Web Store listing goes live.
+      </p>
+    </section>
+  </main>
+
+  <footer class="pine-footer compact">
+    <div class="pf-bottom">
+      <a class="pf-brand" href="/">
+        <svg width="18" height="18" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+          <path d="M33.68 71.09 L33.68 184.91 L132.25 241.81 L222.32 189.81 L222.32 170.19 L132.25 222.19 L50.68 175.09 L50.68 80.91 L132.25 33.81 L222.32 85.81 L222.32 66.19 L132.25 14.19Z" fill="#F3F8F5"/>
+          <path d="M130.96 99.17 L130.96 156.83 L180.89 185.65 L222.32 161.73 L222.32 142.11 L180.89 166.03 L147.96 147.01 L147.96 108.99 L180.89 89.97 L222.32 113.89 L222.32 94.27 L180.89 70.35Z" fill="#6FD3A6"/>
+        </svg>
+        <span>canji</span>
+      </a>
+      <div class="pf-links">
+        <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Firefox</a>
+        <a href="/chrome">Chrome</a>
+        <a href="/changelog">Changelog</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/theme.js"></script>
+</body>
+</html>

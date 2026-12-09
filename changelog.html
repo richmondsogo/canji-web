@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Changelog. Canji</title>
+  <meta name="description" content="Release history and updates for the Canji browser extension." />
+  <meta name="theme-color" content="#144534" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <script>if(localStorage.getItem('canji-site-theme')==='dark')document.documentElement.dataset.theme='dark';</script>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <header class="topbar always-visible" id="topbar">
+    <a class="topbar-brand" href="/">
+      <svg width="20" height="20" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+        <path d="M33.68 71.09 L33.68 184.91 L132.25 241.81 L222.32 189.81 L222.32 170.19 L132.25 222.19 L50.68 175.09 L50.68 80.91 L132.25 33.81 L222.32 85.81 L222.32 66.19 L132.25 14.19Z" fill="currentColor"/>
+        <path d="M130.96 99.17 L130.96 156.83 L180.89 185.65 L222.32 161.73 L222.32 142.11 L180.89 166.03 L147.96 147.01 L147.96 108.99 L180.89 89.97 L222.32 113.89 L222.32 94.27 L180.89 70.35Z" fill="var(--accent)"/>
+      </svg>
+      <span>canji</span>
+    </a>
+    <div class="topbar-right">
+      <button type="button" class="btn btn-icon theme-btn" id="theme-btn" aria-label="Switch to dark mode" title="Toggle light or dark mode">
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm topbar-cta" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Add to Firefox</a>
+    </div>
+  </header>
+
+  <main class="col doc-page">
+    <a class="doc-back" href="/">← Back to Canji</a>
+
+    <h1 class="doc-title">Changelog</h1>
+    <p class="doc-lead">
+      Notable releases and improvements to Canji.
+    </p>
+
+    <article class="release-entry">
+      <div class="release-head">
+        <div class="release-ver">
+          <span class="ver-pill">v2.0.0</span>
+          <h2 style="font-size:19px;font-weight:580;letter-spacing:-0.018em;">Firefox Add-ons launch &amp; full redesign</h2>
+        </div>
+        <span class="release-date">November 7, 2026</span>
+      </div>
+
+      <section class="doc-section" style="margin-top:0;">
+        <h3>What's new</h3>
+        <ul>
+          <li><strong>Live on Firefox Add-ons:</strong> Published <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Canji v2.0.0 for Firefox</a> (Chrome Web Store listing coming soon).</li>
+          <li><strong>In-place reversible conversion:</strong> Converts plain prices, price ranges, and split e-commerce spans directly on the page, with one-click restoration back to the exact original price.</li>
+          <li><strong>Three display styles:</strong> Switch between Replace in place, Beside original (<code>€249.00 ($277.14)</code>), and Replace and highlight.</li>
+          <li><strong>Per-site currency rules:</strong> Configure any website to Ask, Always, or Never convert, and lock custom source-to-target currency pairs per site with instant sync across open tabs.</li>
+          <li><strong>Pinned quick-pick currencies:</strong> Pin up to 8 favorite currencies for instant switching inside the toolbar popup and right-click context menu.</li>
+          <li><strong>Theme-aware on-page toolbar:</strong> Follows Light, Dark, and System themes cleanly inside an isolated overlay with hover rate tooltips on every converted price.</li>
+          <li><strong>170+ currencies with daily rates:</strong> Covers 162 fiat currencies and 14 cryptocurrencies using European Central Bank reference rates with automatic fallback mirrors and an offline rate table.</li>
+        </ul>
+
+        <h3>Improvements &amp; fixes</h3>
+        <ul>
+          <li><strong>Instant live tab sync:</strong> Switching a website to Always or Never in Settings now converts or restores already-open tabs immediately.</li>
+          <li><strong>Hardened local security:</strong> Strengthened permission checks, settings validation, and strict content security policy across both Firefox and Chromium bundles.</li>
+          <li><strong>Smaller, faster extension package:</strong> Reduced the packaged extension size by nearly 60% for faster installs and zero external font downloads.</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="pine-footer compact">
+    <div class="pf-bottom">
+      <a class="pf-brand" href="/">
+        <svg width="18" height="18" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+          <path d="M33.68 71.09 L33.68 184.91 L132.25 241.81 L222.32 189.81 L222.32 170.19 L132.25 222.19 L50.68 175.09 L50.68 80.91 L132.25 33.81 L222.32 85.81 L222.32 66.19 L132.25 14.19Z" fill="#F3F8F5"/>
+          <path d="M130.96 99.17 L130.96 156.83 L180.89 185.65 L222.32 161.73 L222.32 142.11 L180.89 166.03 L147.96 147.01 L147.96 108.99 L180.89 89.97 L222.32 113.89 L222.32 94.27 L180.89 70.35Z" fill="#6FD3A6"/>
+        </svg>
+        <span>canji</span>
+      </a>
+      <div class="pf-links">
+        <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Firefox</a>
+        <a href="/chrome">Chrome</a>
+        <a href="/changelog">Changelog</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canji. See every price on the web in your currency.</title>
+  <meta name="description" content="Canji converts foreign prices right where they appear on any website, without breaking layouts or leaving your browser. Live on Firefox Add-ons." />
+  <meta name="theme-color" content="#144534" />
+  <meta property="og:title" content="Canji. Prices, in your currency." />
+  <meta property="og:description" content="Convert foreign prices right where they appear on any website, without breaking layouts or tracking what you browse." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <script>if(localStorage.getItem('canji-site-theme')==='dark')document.documentElement.dataset.theme='dark';</script>
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="stylesheet" href="/assets/home.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <a class="topbar-brand" href="/">
+      <svg width="20" height="20" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+        <path d="M33.68 71.09 L33.68 184.91 L132.25 241.81 L222.32 189.81 L222.32 170.19 L132.25 222.19 L50.68 175.09 L50.68 80.91 L132.25 33.81 L222.32 85.81 L222.32 66.19 L132.25 14.19Z" fill="currentColor"/>
+        <path d="M130.96 99.17 L130.96 156.83 L180.89 185.65 L222.32 161.73 L222.32 142.11 L180.89 166.03 L147.96 147.01 L147.96 108.99 L180.89 89.97 L222.32 113.89 L222.32 94.27 L180.89 70.35Z" fill="var(--accent)"/>
+      </svg>
+      <span>canji</span>
+    </a>
+
+    <div class="topbar-right">
+      <button type="button" class="btn btn-icon theme-btn" id="theme-btn" aria-label="Switch to dark mode" title="Toggle light or dark mode">
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm topbar-cta" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Add to Firefox</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero col">
+      <div class="hero-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 256 256" fill="none">
+          <path d="M34.93 72.54 L34.93 183.46 L131.00 238.92 L221.07 186.92 L221.07 171.29 L131.00 223.29 L48.46 175.64 L48.46 80.36 L131.00 32.71 L221.07 84.71 L221.07 69.08 L131.00 17.08Z" fill="#F5FAF7"/>
+          <path d="M106.99 93.34 L106.99 162.66 L167.02 197.32 L221.07 166.12 L221.07 150.48 L167.02 181.69 L120.53 154.85 L120.53 101.15 L167.02 74.31 L221.07 105.52 L221.07 89.88 L167.02 58.68Z" fill="#6FD3A6"/>
+        </svg>
+      </div>
+      <h1>See every price on the web in your currency.</h1>
+      <p class="hero-sub">
+        Canji converts foreign prices right where they appear, without breaking layouts or leaving your browser.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Add to Firefox</a>
+        <a class="btn btn-secondary" href="/chrome">Chrome &amp; Chromium</a>
+        <a class="btn btn-secondary" href="#try">Try a price</a>
+      </div>
+      <div class="status-note">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Live on Firefox Add-ons. Chrome, Arc, Brave, and Edge store release <a href="/chrome">coming soon</a>.</span>
+      </div>
+    </section>
+
+    <section class="window-wrap stage-col" aria-label="Interactive Canji in-page product demo">
+      <div class="browser-frame">
+        <div class="browser-chrome">
+          <div class="traffic"><span></span><span></span><span></span></div>
+          <div class="address-bar">store.nordicliving.se</div>
+          <div class="chrome-right" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 256 256" fill="none">
+              <path d="M33.68 71.09 L33.68 184.91 L132.25 241.81 L222.32 189.81 L222.32 170.19 L132.25 222.19 L50.68 175.09 L50.68 80.91 L132.25 33.81 L222.32 85.81 L222.32 66.19 L132.25 14.19Z" fill="currentColor"/>
+              <path d="M130.96 99.17 L130.96 156.83 L180.89 185.65 L222.32 161.73 L222.32 142.11 L180.89 166.03 L147.96 147.01 L147.96 108.99 L180.89 89.97 L222.32 113.89 L222.32 94.27 L180.89 70.35Z" fill="var(--accent)"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="store-viewport">
+          <div class="island-row">
+            <div class="canji-island">
+              <span class="island-dot" id="island-dot"></span>
+              <span class="island-pair" id="island-pair">EUR → USD</span>
+              <span class="island-count">3</span>
+              <div class="island-seg" id="island-seg">
+                <button type="button" data-state="orig">Original</button>
+                <button type="button" data-state="conv" class="active">Converted</button>
+              </div>
+              <select class="island-select" id="cur-select" aria-label="Target currency">
+                <option value="USD" selected>USD</option>
+                <option value="NGN">NGN</option>
+                <option value="GBP">GBP</option>
+                <option value="CAD">CAD</option>
+                <option value="JPY">JPY</option>
+              </select>
+              <button type="button" class="island-play" id="loop-btn" aria-label="Pause auto preview" title="Pause or resume">
+                <svg width="10" height="10" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2.5" width="3.5" height="11" rx="1"/><rect x="9.5" y="2.5" width="3.5" height="11" rx="1"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="store-head">
+            <div class="store-title">Nordic Living Studio</div>
+            <div class="store-nav">
+              <span>Lighting</span>
+              <span>Furniture</span>
+              <span>Workspace</span>
+              <span>Cart (2)</span>
+            </div>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-art" aria-hidden="true">
+                <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="24" r="14" stroke="var(--accent)" stroke-width="1.6" stroke-dasharray="3 3"/>
+                  <line x1="24" y1="7" x2="24" y2="41" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4"/>
+                  <line x1="7" y1="24" x2="41" y2="24" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4"/>
+                  <circle cx="24" cy="24" r="4" fill="var(--accent)"/>
+                </svg>
+              </div>
+              <div class="product-info">
+                <span class="product-cat">Lamps</span>
+                <div class="product-name">Klint Brass Task Lamp</div>
+                <div class="product-desc">Spun brass reflector with marble base.</div>
+                <div class="product-foot">
+                  <span class="price-host" data-eur="249" data-orig="€249.00">
+                    <span class="p-main">$278.01</span>
+                    <span class="price-beside"></span>
+                    <span class="cc-tip">
+                      <span class="cc-tip-main">Original: €249.00 → $278.01</span>
+                      <span class="cc-tip-sub">1 EUR = 1.1165 USD · Daily rate</span>
+                    </span>
+                  </span>
+                  <span class="mini-bag">Add to bag</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-art" aria-hidden="true">
+                <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                  <rect x="12" y="13" width="24" height="16" rx="4" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.6"/>
+                  <line x1="12" y1="22" x2="36" y2="22" stroke="var(--accent)" stroke-width="1.6"/>
+                  <line x1="16" y1="29" x2="13" y2="38" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.6" stroke-linecap="round"/>
+                  <line x1="32" y1="29" x2="35" y2="38" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="product-info">
+                <span class="product-cat">Chairs</span>
+                <div class="product-name">Aalto Lounge Chair</div>
+                <div class="product-desc">Pressed birch plywood with linen webbing.</div>
+                <div class="product-foot">
+                  <span class="price-host" data-eur="680" data-orig="€680.00">
+                    <span class="p-main">$759.22</span>
+                    <span class="price-beside"></span>
+                    <span class="cc-tip">
+                      <span class="cc-tip-main">Original: €680.00 → $759.22</span>
+                      <span class="cc-tip-sub">1 EUR = 1.1165 USD · Daily rate</span>
+                    </span>
+                  </span>
+                  <span class="mini-bag">Add to bag</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-art" aria-hidden="true">
+                <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                  <line x1="24" y1="8" x2="24" y2="14" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="24" cy="23" r="9" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.6"/>
+                  <line x1="24" y1="32" x2="24" y2="38" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.6" stroke-linecap="round"/>
+                  <line x1="18" y1="38" x2="30" y2="38" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="product-info">
+                <span class="product-cat">Pendants</span>
+                <div class="product-name">Henningsen Glass Pendant</div>
+                <div class="product-desc">Three-shade glare-free lighting system.</div>
+                <div class="product-foot">
+                  <span class="price-host" data-eur="415.5" data-orig="€415.50">
+                    <span class="p-main">$463.91</span>
+                    <span class="price-beside"></span>
+                    <span class="cc-tip">
+                      <span class="cc-tip-main">Original: €415.50 → $463.91</span>
+                      <span class="cc-tip-sub">1 EUR = 1.1165 USD · Daily rate</span>
+                    </span>
+                  </span>
+                  <span class="mini-bag">Add to bag</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="mode-footer">
+          <span>Hover any price to inspect the original amount and exchange rate.</span>
+          <div class="mode-pills" id="mode-pills" role="group" aria-label="Display style">
+            <button type="button" data-mode="replace" class="active">Replace in place</button>
+            <button type="button" data-mode="beside">Beside original</button>
+            <button type="button" data-mode="highlight">Highlight</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec col" id="try">
+      <h2 class="sec-lead">Try any price right here.</h2>
+      <p class="sec-sub">Type an amount from any international store and see how Canji reads it.</p>
+
+      <div class="try-box">
+        <div class="try-row">
+          <span>Type</span>
+          <input class="try-input" id="try-in" value="€249" spellcheck="false" aria-label="Type any price such as €249 or ¥14,800" />
+          <span>and Canji reads it as</span>
+          <span class="try-result" id="try-out">$278.01</span>
+        </div>
+        <div class="try-meta-row">
+          <div class="sample-chips" id="try-samples">
+            <button type="button" class="sample-chip" data-val="€249">€249</button>
+            <button type="button" class="sample-chip" data-val="¥14,800">¥14,800</button>
+            <button type="button" class="sample-chip" data-val="£68">£68</button>
+            <button type="button" class="sample-chip" data-val="₦185,000">₦185,000</button>
+            <button type="button" class="sample-chip" data-val="CA$120">CA$120</button>
+          </div>
+          <span class="try-rate-note" id="try-rate-note">1 EUR = 1.1165 USD</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec col" id="how">
+      <h2 class="sec-lead">Built to disappear while you shop.</h2>
+      <p class="sec-sub">Smart detection, per-site rules, and daily rates across 170+ currencies.</p>
+
+      <div class="cap-grid">
+        <div class="cap-item">
+          <div class="cap-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16V4m0 0L3 8m4-4l4 4M17 8v12m0 0l4-4m-4 4l-4-4"/></svg>
+          </div>
+          <h3>Converts in place</h3>
+          <p>Handles product pages, price ranges, and split checkout totals without breaking page layouts.</p>
+        </div>
+
+        <div class="cap-item">
+          <div class="cap-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          </div>
+          <h3>One-click original</h3>
+          <p>Hover any converted price to see the original and rate, or switch the whole page back instantly.</p>
+        </div>
+
+        <div class="cap-item">
+          <div class="cap-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18"/></svg>
+          </div>
+          <h3>Per-site rules</h3>
+          <p>Set international stores to convert automatically, ask first on new websites, or leave local sites alone.</p>
+        </div>
+
+        <div class="cap-item">
+          <div class="cap-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 12h10"/></svg>
+          </div>
+          <h3>Three display styles</h3>
+          <p>Replace prices cleanly, show them beside the original, or add a soft highlight so changes stand out.</p>
+        </div>
+
+        <div class="cap-item">
+          <div class="cap-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
+          </div>
+          <h3>Right-click any price</h3>
+          <p>Highlight a single figure anywhere on a page and convert it into your pinned currencies right away.</p>
+        </div>
+
+        <div class="cap-item">
+          <div class="cap-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/><path d="M9.5 12l1.8 1.8 3.5-3.6"/></svg>
+          </div>
+          <h3>Private by default</h3>
+          <p>Runs locally inside your browser with no account, no analytics, and no browsing history collected.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec col" id="faq">
+      <h2 class="sec-lead">Questions</h2>
+      <p class="sec-sub">Everything else worth knowing before you install.</p>
+
+      <div class="faq-accordion" id="faq-accordion">
+        <div class="acc-item" data-open="true">
+          <button type="button" class="acc-trigger" aria-expanded="true">
+            <span>Which browsers is Canji available on?</span>
+            <span class="acc-icon" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3.2v9.6M3.2 8h9.6"/></svg>
+            </span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-inner">
+              <p class="acc-body">Canji is live today on the <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Firefox Add-ons store</a>. The Chrome Web Store release for Chrome, Arc, Brave, and Edge is <a href="/chrome">coming soon</a>, and you can already load the Chromium build manually from GitHub.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item" data-open="false">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span>Where do the exchange rates come from?</span>
+            <span class="acc-icon" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3.2v9.6M3.2 8h9.6"/></svg>
+            </span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-inner">
+              <p class="acc-body">Rates update daily from central bank and public currency feeds across 170+ currencies, with automatic backup feeds so conversion stays reliable.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item" data-open="false">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span>Does Canji see or save my browsing history?</span>
+            <span class="acc-icon" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3.2v9.6M3.2 8h9.6"/></svg>
+            </span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-inner">
+              <p class="acc-body">No. Page conversion happens completely inside your browser tab. Canji never asks for an account and never sends your URLs or page text to any server. Read the full <a href="/privacy">Privacy Policy</a>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item" data-open="false">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span>How does it tell US, Canadian, and Australian "$" apart?</span>
+            <span class="acc-icon" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3.2v9.6M3.2 8h9.6"/></svg>
+            </span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-inner">
+              <p class="acc-body">Canji checks prefixes like CA$ or AU$, store metadata, and the site domain first. Whenever a website only prints a plain "$", it falls back to whichever dollar you pick in settings.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item" data-open="false">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span>Can I turn it off on websites already in my currency?</span>
+            <span class="acc-icon" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3.2v9.6M3.2 8h9.6"/></svg>
+            </span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-inner">
+              <p class="acc-body">Yes. Open Canji from your toolbar to set any website to Ask, Always, or Never, or click Show original anytime to restore the page immediately.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pine-footer" id="install">
+    <div class="pf-cta">
+      <h2>Shop anywhere, in your currency.</h2>
+      <p>Available now on Firefox Add-ons. Chrome, Arc, Brave, and Edge store release coming soon.</p>
+      <div class="pf-actions">
+        <a class="btn btn-cream" href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Add to Firefox</a>
+        <a class="btn btn-pine-ghost" href="/chrome">Chrome &amp; Chromium</a>
+      </div>
+    </div>
+
+    <div class="pf-bottom">
+      <a class="pf-brand" href="/">
+        <svg width="18" height="18" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+          <path d="M33.68 71.09 L33.68 184.91 L132.25 241.81 L222.32 189.81 L222.32 170.19 L132.25 222.19 L50.68 175.09 L50.68 80.91 L132.25 33.81 L222.32 85.81 L222.32 66.19 L132.25 14.19Z" fill="#F3F8F5"/>
+          <path d="M130.96 99.17 L130.96 156.83 L180.89 185.65 L222.32 161.73 L222.32 142.11 L180.89 166.03 L147.96 147.01 L147.96 108.99 L180.89 89.97 L222.32 113.89 L222.32 94.27 L180.89 70.35Z" fill="#6FD3A6"/>
+        </svg>
+        <span>canji</span>
+      </a>
+      <div class="pf-links">
+        <a href="https://addons.mozilla.org/en-US/firefox/addon/canji/" target="_blank" rel="noopener noreferrer">Firefox</a>
+        <a href="/chrome">Chrome</a>
+        <a href="/changelog">Changelog</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="https://github.com/richmondsogo/canji" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/theme.js"></script>
+  <script src="/assets/home.js"></script>
+</body>
+</html>
